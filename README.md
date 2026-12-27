@@ -1,3 +1,5 @@
+# 🔴DISCORD ADDED SECURITY TO SPAM, THIS COULD GET YOUR ACCOUNT FLAGGED.🔴
+
 # 📦 Discord GIGANTIC File Sender (Without nitro!)
 
 Ever wanted to send a massive folder (Like a game, an app) or a huge video to a friend over Discord, only to be slapped with that annoying file size limit "10mb" or "500mb"?
